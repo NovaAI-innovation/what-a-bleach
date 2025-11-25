@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - What a Bleach</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="logo.webp" alt="What a Bleach" class="logo-image">
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <button class="nav-toggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero page-hero-portfolio">
+            <div class="page-hero-background"></div>
+            <div class="container">
+                <h1>Our Portfolio</h1>
+                <p class="page-subtitle">Transformation Gallery</p>
+            </div>
+        </section>
+
+        <section class="portfolio-section">
+            <div class="container">
+                <div class="portfolio-filters">
+                    <button class="filter-btn active" data-filter="all">All Work</button>
+                    <button class="filter-btn" data-filter="color-correction">Color Correction</button>
+                    <button class="filter-btn" data-filter="stylization">Stylization</button>
+                    <button class="filter-btn" data-filter="custom-color">Custom Color</button>
+                </div>
+
+                <div class="portfolio-grid" id="portfolioGrid">
+                    <div class="portfolio-item" data-category="color-correction">
+                        <div class="portfolio-image">
+                            <img src="images/FB_IMG_1561997440206.jpg" alt="Color Correction Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Color Correction</h3>
+                                <p>Professional Color Transformation</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="color-correction">
+                        <div class="portfolio-image">
+                            <img src="images/FB_IMG_1561997627128.jpg" alt="Color Correction Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Color Correction</h3>
+                                <p>Expert Color Correction</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="color-correction">
+                        <div class="portfolio-image">
+                            <img src="images/FB_IMG_1561997661606.jpg" alt="Color Correction Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Color Correction</h3>
+                                <p>Beautiful Hair Transformation</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="color-correction">
+                        <div class="portfolio-image">
+                            <img src="images/FB_IMG_1561997687683.jpg" alt="Color Correction Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Color Correction</h3>
+                                <p>Stunning Color Correction</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="color-correction">
+                        <div class="portfolio-image">
+                            <img src="images/FB_IMG_1561997717728.jpg" alt="Color Correction Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Color Correction</h3>
+                                <p>Professional Color Work</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="color-correction">
+                        <div class="portfolio-image">
+                            <img src="images/FB_IMG_1561997754242.jpg" alt="Color Correction Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Color Correction</h3>
+                                <p>Expert Hair Color Correction</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="color-correction">
+                        <div class="portfolio-image">
+                            <img src="images/FB_IMG_1698611042239.jpg" alt="Color Correction Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Color Correction</h3>
+                                <p>Amazing Color Transformation</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="color-correction">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_0486.JPG" alt="Color Correction Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Color Correction</h3>
+                                <p>Professional Color Correction</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="color-correction">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_0608.JPG" alt="Color Correction Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Color Correction</h3>
+                                <p>Beautiful Hair Color Work</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="color-correction">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_20200723_150706_258.jpg" alt="Color Correction Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Color Correction</h3>
+                                <p>Expert Color Transformation</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="color-correction">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_2112.JPG" alt="Color Correction Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Color Correction</h3>
+                                <p>Stunning Color Correction</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="color-correction">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_2325.JPG" alt="Color Correction Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Color Correction</h3>
+                                <p>Professional Hair Color</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="color-correction">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_2557.JPG" alt="Color Correction Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Color Correction</h3>
+                                <p>Expert Color Work</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="color-correction">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_2574.JPG" alt="Color Correction Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Color Correction</h3>
+                                <p>Beautiful Transformation</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Custom Color Images -->
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/20191207_134022.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Vibrant Custom Color Work</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/20191207_134046.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Bold Custom Color Design</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/20200910_162037.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Stunning Custom Color</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/20200916_181644.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Beautiful Custom Color</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/20211219_145836.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Expert Custom Color Work</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/20211220_112830.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Professional Custom Color</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/FB_IMG_1561997356756.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Amazing Custom Color</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/FB_IMG_1561997383153.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Stunning Custom Color Design</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/FB_IMG_1561997446976.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Vibrant Custom Color</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/FB_IMG_1561997581770.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Beautiful Custom Color Work</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/FB_IMG_1561997683048.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Expert Custom Color</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/FB_IMG_1561997788953.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Stunning Custom Color Transformation</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/FB_IMG_1561997829363.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Professional Custom Color</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/FB_IMG_1561997933673.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Amazing Custom Color Work</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/FB_IMG_1602729076379.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Beautiful Custom Color Design</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/FB_IMG_1699064804337.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Stunning Custom Color</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_20200620_111923.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Expert Custom Color Work</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_20200620_111933.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Vibrant Custom Color</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_20200620_130639.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Beautiful Custom Color</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_20200620_130651.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Stunning Custom Color Design</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_20200813_132300.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Professional Custom Color</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_20200813_132307.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Amazing Custom Color Work</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_20200813_132310.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Expert Custom Color</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_20200814_161418.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Beautiful Custom Color</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_20200814_161426.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Stunning Custom Color</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_20200814_161509.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Professional Custom Color Work</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_20240606_200352.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Vibrant Custom Color Design</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_20240606_200453.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Amazing Custom Color</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_20240823_130242.jpg" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Expert Custom Color Transformation</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_2148.JPG" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Beautiful Custom Color Work</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="custom-color">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_2149.JPG" alt="Custom Color Transformation" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Custom Color</h3>
+                                <p>Stunning Custom Color</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Stylization and Extensions Images -->
+                    <div class="portfolio-item" data-category="stylization">
+                        <div class="portfolio-image">
+                            <img src="images/FB_IMG_1561997569747.jpg" alt="Styling and Extensions" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Stylization</h3>
+                                <p>Professional Styling Work</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="stylization">
+                        <div class="portfolio-image">
+                            <img src="images/FB_IMG_1561997639214.jpg" alt="Styling and Extensions" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Stylization</h3>
+                                <p>Expert Styling & Extensions</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="stylization">
+                        <div class="portfolio-image">
+                            <img src="images/FB_IMG_1561997642831.jpg" alt="Styling and Extensions" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Stylization</h3>
+                                <p>Beautiful Styling Work</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="stylization">
+                        <div class="portfolio-image">
+                            <img src="images/FB_IMG_1561997770998.jpg" alt="Styling and Extensions" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Stylization</h3>
+                                <p>Stunning Styling & Extensions</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="stylization">
+                        <div class="portfolio-image">
+                            <img src="images/FB_IMG_1698258383762.jpg" alt="Styling and Extensions" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Stylization</h3>
+                                <p>Professional Extensions</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="stylization">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_0010~2.JPG" alt="Styling and Extensions" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Stylization</h3>
+                                <p>Expert Styling Work</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="stylization">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_20200723_195022.jpg" alt="Styling and Extensions" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Stylization</h3>
+                                <p>Beautiful Styling & Extensions</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="stylization">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_20200813_132300.jpg" alt="Styling and Extensions" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Stylization</h3>
+                                <p>Professional Styling</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="stylization">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_20200814_132119.jpg" alt="Styling and Extensions" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Stylization</h3>
+                                <p>Stunning Styling Work</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="stylization">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_20200814_161509.jpg" alt="Styling and Extensions" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Stylization</h3>
+                                <p>Expert Extensions Work</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="stylization">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_20240628_000900_639.jpg" alt="Styling and Extensions" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Stylization</h3>
+                                <p>Beautiful Styling & Extensions</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="stylization">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_20240702_112054.jpg" alt="Styling and Extensions" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Stylization</h3>
+                                <p>Professional Styling Work</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="stylization">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_20240718_034237_HDR.jpg" alt="Styling and Extensions" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Stylization</h3>
+                                <p>Stunning Styling & Extensions</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="stylization">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_5720~2.jpg" alt="Styling and Extensions" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Stylization</h3>
+                                <p>Expert Styling Work</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="stylization">
+                        <div class="portfolio-image">
+                            <img src="images/IMG_6179.JPG" alt="Styling and Extensions" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <h3>Stylization</h3>
+                                <p>Beautiful Styling & Extensions</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <span class="lightbox-close">&times;</span>
+            <div class="lightbox-image">
+                <div class="lightbox-placeholder">
+                    <span>Portfolio Image</span>
+                </div>
+            </div>
+            <div class="lightbox-info">
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxDescription"></p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>What a Bleach</h3>
+                    <p>Expert hair color correction and stylization services</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li>Color Correction</li>
+                        <li>Stylization</li>
+                        <li>Custom Color</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 What a Bleach. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
